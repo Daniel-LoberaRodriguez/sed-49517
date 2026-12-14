@@ -1,4 +1,4 @@
-#include "simon.h"
+ #include "simon.h"
 
 /* Nivel máximo de la partida */
 #define SIMON_MAX_LEVEL 100
