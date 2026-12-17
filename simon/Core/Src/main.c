@@ -23,11 +23,12 @@
 /* USER CODE BEGIN Includes */
 #include <stdlib.h>
 
-#include "game.h"
-#include "sequence.h"
-#include "leds.h"
-#include "buttons.h"
-#include "hardware.h"
+#include "coordinator.h"
+//#include "game.h"
+//#include "sequence.h"
+//#include "leds.h"
+//#include "buttons.h"
+//#include "hardware.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -113,20 +114,21 @@ int main(void)
   /* USER CODE BEGIN 2 */
   ///////////////////////SIMON///////////////////////////
   
-  LEDs_Init();
+  //LEDs_Init();
 
   
-  Buttons_Init();
+  //Buttons_Init();
 
   // Inicializar ADC y buzzer
-  Hardware_Init();
+  //Hardware_Init();
 
   // Inicializar semilla del generador aleatorio
-  srand(Hardware_Read_Potentiometer() ^ HAL_GetTick());
+  //srand(Hardware_Read_Potentiometer() ^ HAL_GetTick());
 
   // Inicializar juego y generar primera secuencia
-  Game_Init();
-
+  //Game_Init();
+  Coordinator_Init();
+	
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -136,7 +138,7 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-	  Game_Update();
+	  Coordinator_Update();
   }
   /* USER CODE END 3 */
 }
