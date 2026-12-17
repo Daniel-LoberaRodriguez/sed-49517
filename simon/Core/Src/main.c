@@ -112,10 +112,10 @@ int main(void)
   MX_TIM4_Init();
   /* USER CODE BEGIN 2 */
   ///////////////////////SIMON///////////////////////////
-  // Inicializar modulo de LEDs
+  
   LEDs_Init();
 
-  // Inicializar modulo de pulsadores
+  
   Buttons_Init();
 
   // Inicializar ADC y buzzer
