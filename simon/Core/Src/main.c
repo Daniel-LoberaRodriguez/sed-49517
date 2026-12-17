@@ -70,7 +70,6 @@ static void MX_TIM4_Init(void);
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
-// Puente entre las interrupciones HAL y el modulo de botones
 void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
 {
 
