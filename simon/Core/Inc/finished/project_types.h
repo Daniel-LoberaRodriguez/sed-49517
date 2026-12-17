@@ -20,7 +20,7 @@ typedef enum
     SIMON_COLOR_GREEN =1,
     SIMON_COLOR_BLUE =2,
     SIMON_COLOR_YELLOW =3,
-} SimonColor
+} SimonColor;
 
 /* Estados posibles de la partida */
 typedef enum
